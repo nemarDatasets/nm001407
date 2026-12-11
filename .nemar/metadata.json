@@ -1,0 +1,72 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Guangting Mai": {},
+    "Peter Howell": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.1093/cercor/bhab298",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001407",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001407",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Causal relationship between the right auditory cortex and speech-evoked envelope-following response: tDCS-EEG dataset",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "42.44 GB (112 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "This dataset contains BioSemi EEG recordings acquired before and after transcranial direct current stimulation (tDCS) over the right auditory cortex. It was collected to examine the causal relationship between the right auditory cortex and the speech-evoked envelope-following response. Recordings from 5 participants cover pre- and post-tDCS sessions with left and right ear stimulation blocks, and were converted to BIDS from the original GIN deposit.",
+  "methods_description": "EEG was recorded with a BioSemi system (BDF format) before and after tDCS, in blocks with speech stimuli presented to the left or right ear. There are 110 recordings from 5 participants.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "tDCS"
+    },
+    {
+      "term": "Transcranial Direct Current Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D065908"
+    },
+    {
+      "term": "Auditory Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001303"
+    },
+    {
+      "term": "envelope-following response"
+    },
+    {
+      "term": "speech perception"
+    }
+  ],
+  "source_hash": "c35bf1422e8f23a28043e3649a07198a21df1291669b2552fede9ab0c402e1e1"
+}
