@@ -1,0 +1,12 @@
+# Causal relationship between the right auditory cortex and speech-evoked envelope-following response: tDCS-EEG dataset
+
+BIDS conversion of the BioSemi BDF tDCS-EEG recordings from GIN (`https://gin.g-node.org/guangting-mai/tdcs-eeg_data_cercor-bhab298`, commit `a1d41b098596a251e8ee4a8c6782e3c38aa67444`, `CC0-1.0`).
+
+Companion publication: Mai & Howell, *Cerebral Cortex* (2021), `https://doi.org/10.1093/cercor/bhab298`.
+
+## Scope
+- 5 participant folders (`01..05`), 110 BDF recordings (`pre-tDCS` / `post-tDCS`, left/right ear blocks).
+- Auxiliary `.mat`/summary `.txt` files omitted.
+
+## Ethics
+No verbatim ethics approval statement was extracted from open full-text sources at upload; `EthicsApprovals` is therefore not set.
