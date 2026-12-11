@@ -9,4 +9,4 @@ Companion publication: Mai & Howell, *Cerebral Cortex* (2021), `https://doi.org/
 - Auxiliary `.mat`/summary `.txt` files omitted.
 
 ## Ethics
-No verbatim ethics approval statement was extracted from open full-text sources at upload; `EthicsApprovals` is therefore not set.
+The present study was approved by the UCL Research Ethics Committee, and informed consents were obtained from all participants who were recruited for the experiments. (Companion publication: `https://doi.org/10.1093/cercor/bhab298`.)
