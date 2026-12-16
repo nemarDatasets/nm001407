@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Causal relationship between the right auditory cortex and speech-evoked envelope-following response: tDCS-EEG dataset",
-  "description": "This dataset contains BioSemi EEG recordings acquired before and after transcranial direct current stimulation (tDCS) to examine the causal role of the right auditory cortex in the speech-evoked envelope-following response. It includes 5 participants with 110 recordings from pre-tDCS and post-tDCS sessions, with stimuli presented to the left and right ear in separate blocks. The data are a BIDS conversion of the original GIN deposit accompanying the Cerebral Cortex publication.",
-  "methods_description": "Continuous EEG was recorded with a BioSemi system (BDF format) before and after tDCS, with speech stimuli presented in separate left-ear and right-ear blocks.",
+  "description": "This dataset contains BioSemi EEG recordings acquired before and after transcranial direct current stimulation (tDCS) to investigate the causal role of the right auditory cortex in the speech-evoked envelope-following response. It includes 5 participants with pre- and post-tDCS recordings for left- and right-ear stimulation blocks. The data are a BIDS conversion of the original GIN deposit accompanying the Cerebral Cortex publication.",
+  "methods_description": "EEG was recorded with a BioSemi system (BDF format) before and after tDCS, with separate left-ear and right-ear stimulation blocks. The dataset comprises 110 recordings from 5 participants.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,7 +31,7 @@
       "term": "envelope-following response"
     },
     {
-      "term": "speech perception"
+      "term": "speech"
     }
   ],
   "related_identifiers": [
@@ -68,5 +68,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "e7e7c1fbe8c16c857314691b5345db0cdf7175bb30709cbf03cbca4ad77c2ef3"
+  "source_hash": "d63626e217a3d7cd83cd578be6ff91cc6838f83bd75825cdb9680fe8fbf3ff47"
 }
