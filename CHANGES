@@ -1,8 +1,2 @@
-1.0.2 2026-12-16
-  - Added verbatim LICENSE file matching dataset_description.json (CC0-1.0).
-
-1.0.1 2026-12-11
-  - Recorded verbatim EthicsApprovals from https://doi.org/10.1093/cercor/bhab298, ensured non-annex .gitattributes rules and regular-Git 4-file derivatives/neuralreport/ QC.
-
-1.0.0 2026-12-11
-  - Initial NEMAR BIDS conversion of 110 BioSemi BDF files from GIN commit a1d41b098596.
+1.0.2	2026-12-20
+  - Added file organization and recording setup section to README, updated 110 BDF recordings to 110 BrainVision recordings converted from BDF, and removed non-standard LICENSE file.
