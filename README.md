@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001407-blue)](https://doi.org/10.82901/nemar.nm001407)
+
 # Causal relationship between the right auditory cortex and speech-evoked envelope-following response: tDCS-EEG dataset
 
 This dataset holds scalp EEG recorded before and after transcranial direct current stimulation (tDCS) while participants listened to a repeated speech syllable, for measuring the speech-evoked envelope-following response (EFR). It is a BIDS conversion of the BioSemi BDF recordings that the authors shared on GIN.
