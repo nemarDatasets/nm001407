@@ -16,3 +16,5 @@ The present study was approved by the UCL Research Ethics Committee, and informe
 - **Format:** 110 BrainVision recordings converted from BDF (`.vhdr`, `.vmrk`, `.eeg`), organized in BIDS format under `sub-<label>/eeg/`.
 - **Channel Count:** 48 channels per recording
 - **Sampling Rate:** 16384.0 Hz
+
+Upstream license file: https://gin.g-node.org/guangting-mai/tdcs-eeg_data_cercor-bhab298/raw/master/LICENSE
