@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Causal relationship between the right auditory cortex and speech-evoked envelope-following response: tDCS-EEG dataset",
-  "description": "EEG recordings from a combined transcranial direct current stimulation (tDCS) and electroencephalography study examining the causal role of the right auditory cortex in the speech-evoked envelope-following response. The dataset contains BioSemi recordings, converted to BIDS, from 5 participants before and after tDCS, with left- and right-ear stimulation blocks.",
-  "methods_description": "BioSemi EEG recordings (48 channels, 16384 Hz sampling rate) were collected before and after tDCS, in separate left-ear and right-ear blocks. The original BDF files were converted to BrainVision format.",
+  "description": "This dataset contains BioSemi EEG recordings acquired before and after transcranial direct current stimulation (tDCS) of the right auditory cortex. It was collected to examine the causal relationship between the right auditory cortex and the speech-evoked envelope-following response. Recordings from five participants cover left- and right-ear stimulation blocks, and were converted to BIDS in BrainVision format.",
+  "methods_description": "EEG was recorded with a BioSemi system (48 channels, 16384 Hz sampling rate) before and after tDCS, in separate left-ear and right-ear stimulation blocks. The original BDF files were converted to BrainVision format (110 recordings across 5 participants).",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,7 +31,7 @@
       "term": "envelope-following response"
     },
     {
-      "term": "speech"
+      "term": "speech perception"
     }
   ],
   "related_identifiers": [
@@ -57,7 +57,7 @@
     "eeg"
   ],
   "sizes": [
-    "42.44 GB (112 files)"
+    "42.44 GB (111 files)"
   ],
   "formats": [
     ".eeg",
@@ -69,5 +69,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "c58072d388aab62a500340d6608849c773451f2867de7488c67343631bb122ce"
+  "source_hash": "65e881f10c27e48e41b7c926e4f2f12b78fb292af3f7857b1e1c95fe676ff1e0"
 }
