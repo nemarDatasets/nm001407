@@ -32,6 +32,7 @@ There are 110 BrainVision recordings converted from BDF, not the full 120. In th
 ## Recording setup
 - **System:** BioSemi ActiveTwo, 16384 Hz sampling rate. Ground electrodes were CMS and DRL at parieto-occipital sites.
 - **Channels:** 48 per recording: 32 inputs with cap position names, 8 external electrode inputs (`EXG1` to `EXG8`), 7 auxiliary inputs (types GSR, MISC, RESP, PPG and TEMP) and 1 `Status` trigger channel (type TRIG).
+- **Channel counts in the sidecars:** the count fields in `_eeg.json` cover 43 channels (40 EEG, 2 MISC and 1 trigger). BIDS has no count field for the other 5 channels (2 GSR, 1 RESP, 1 PPG and 1 TEMP), which are listed in `_channels.tsv`.
 - **Which channels carry signal:** the publication reports three active scalp electrodes (Cz, C3 and C4) with bilateral earlobes as reference. In 9 upstream files checked across the five participants, the 32 cap-named inputs, including the one named `Cz`, contained only about 1 microvolt of noise, and the auxiliary inputs were flat. The larger signals were on `EXG1` to `EXG6` (`EXG1` to `EXG5` in one file). The GIN record does not say which electrode was connected to which `EXG` input, so ask the authors before assigning positions.
 - The `status` column in `_channels.tsv` is a default value, not a quality rating.
 
