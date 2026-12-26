@@ -31,19 +31,19 @@ AF4	EEG	µV	0.0	3334.0	ElectroEncephaloGram	16384.0	good	n/a
 Fp2	EEG	µV	0.0	3334.0	ElectroEncephaloGram	16384.0	good	n/a
 Fz	EEG	µV	0.0	3334.0	ElectroEncephaloGram	16384.0	good	n/a
 Cz	EEG	µV	0.0	3334.0	ElectroEncephaloGram	16384.0	good	n/a
-EXG1	EEG	µV	0.0	3334.0	ElectroEncephaloGram	16384.0	good	n/a
-EXG2	EEG	µV	0.0	3334.0	ElectroEncephaloGram	16384.0	good	n/a
-EXG3	EEG	µV	0.0	3334.0	ElectroEncephaloGram	16384.0	good	n/a
-EXG4	EEG	µV	0.0	3334.0	ElectroEncephaloGram	16384.0	good	n/a
-EXG5	EEG	µV	0.0	3334.0	ElectroEncephaloGram	16384.0	good	n/a
-EXG6	EEG	µV	0.0	3334.0	ElectroEncephaloGram	16384.0	good	n/a
-EXG7	EEG	µV	0.0	3334.0	ElectroEncephaloGram	16384.0	good	n/a
-EXG8	EEG	µV	0.0	3334.0	ElectroEncephaloGram	16384.0	good	n/a
-GSR1	EEG	µV	0.0	3334.0	ElectroEncephaloGram	16384.0	good	n/a
-GSR2	EEG	µV	0.0	3334.0	ElectroEncephaloGram	16384.0	good	n/a
-Erg1	EEG	µV	0.0	3334.0	ElectroEncephaloGram	16384.0	good	n/a
-Erg2	EEG	µV	0.0	3334.0	ElectroEncephaloGram	16384.0	good	n/a
-Resp	EEG	µV	0.0	3334.0	ElectroEncephaloGram	16384.0	good	n/a
-Plet	EEG	µV	0.0	3334.0	ElectroEncephaloGram	16384.0	good	n/a
-Temp	EEG	µV	0.0	3334.0	ElectroEncephaloGram	16384.0	good	n/a
+EXG1	EEG	µV	0.0	3334.0	External electrode input; site not given upstream	16384.0	good	n/a
+EXG2	EEG	µV	0.0	3334.0	External electrode input; site not given upstream	16384.0	good	n/a
+EXG3	EEG	µV	0.0	3334.0	External electrode input; site not given upstream	16384.0	good	n/a
+EXG4	EEG	µV	0.0	3334.0	External electrode input; site not given upstream	16384.0	good	n/a
+EXG5	EEG	µV	0.0	3334.0	External electrode input; site not given upstream	16384.0	good	n/a
+EXG6	EEG	µV	0.0	3334.0	External electrode input; site not given upstream	16384.0	good	n/a
+EXG7	EEG	µV	0.0	3334.0	External electrode input; site not given upstream	16384.0	good	n/a
+EXG8	EEG	µV	0.0	3334.0	External electrode input; site not given upstream	16384.0	good	n/a
+GSR1	GSR	µV	0.0	3334.0	Galvanic skin response input	16384.0	good	n/a
+GSR2	GSR	µV	0.0	3334.0	Galvanic skin response input	16384.0	good	n/a
+Erg1	MISC	µV	0.0	3334.0	Ergo auxiliary input	16384.0	good	n/a
+Erg2	MISC	µV	0.0	3334.0	Ergo auxiliary input	16384.0	good	n/a
+Resp	RESP	µV	0.0	3334.0	Respiration input	16384.0	good	n/a
+Plet	PPG	µV	0.0	3334.0	Plethysmograph input	16384.0	good	n/a
+Temp	TEMP	µV	0.0	3334.0	Temperature input	16384.0	good	n/a
 Status	TRIG	n/a	0.0	3334.0	Trigger	16384.0	good	n/a

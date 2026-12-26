@@ -1,20 +1,42 @@
 # Causal relationship between the right auditory cortex and speech-evoked envelope-following response: tDCS-EEG dataset
 
-BIDS conversion of the BioSemi BDF tDCS-EEG recordings from GIN (`https://gin.g-node.org/guangting-mai/tdcs-eeg_data_cercor-bhab298`, commit `a1d41b098596a251e8ee4a8c6782e3c38aa67444`, `CC0-1.0`).
+This dataset holds scalp EEG recorded before and after transcranial direct current stimulation (tDCS) while participants listened to a repeated speech syllable, for measuring the speech-evoked envelope-following response (EFR). It is a BIDS conversion of the BioSemi BDF recordings that the authors shared on GIN.
 
-Companion publication: Mai & Howell, *Cerebral Cortex* (2021), `https://doi.org/10.1093/cercor/bhab298`.
+## Source
+- Data record: https://gin.g-node.org/guangting-mai/tdcs-eeg_data_cercor-bhab298, commit `a1d41b098596a251e8ee4a8c6782e3c38aa67444`.
+- License: CC0-1.0, as given by the upstream license file at https://gin.g-node.org/guangting-mai/tdcs-eeg_data_cercor-bhab298/raw/master/LICENSE
+- Companion publication: Mai G, Howell P. Causal relationship between the right auditory cortex and speech-evoked envelope-following response: evidence from combined transcranial stimulation and electroencephalography. *Cerebral Cortex* 32(7), 1437-1454. https://doi.org/10.1093/cercor/bhab298
 
 ## Scope
-- 5 participant folders (`01..05`), 110 BrainVision recordings converted from BDF (`pre-tDCS` / `post-tDCS`, left/right ear blocks).
-- Auxiliary `.mat`/summary `.txt` files omitted.
+- The publication reports 90 right-handed, normal-hearing participants (18 to 40 years old) in five tDCS groups of 18. The GIN record contains raw recordings for 5 participants, all from the group that received anodal tDCS over the right auditory cortex. All 110 raw recordings in the record are included here.
+- Age, sex and other participant details are not given per person upstream, so they are `n/a` in `participants.tsv`.
+- The individual average waveforms (one `.mat` file) and their instruction text file on GIN are not included.
+
+## Experiment
+- **Stimulus:** a 120 ms /i/ syllable with a 136 Hz fundamental frequency, played to one ear at 85 dB SPL, with 120 ms between syllables. Each ear received 3000 sweeps, split into six blocks of 500 (about 2 minutes each).
+- **tDCS:** 1 mA for 25 minutes. The post-tDCS EEG was completed within 45 minutes after stimulation ended.
+- **Task:** passive listening while looking at a fixation cross.
+
+## File organization
+Files follow `sub-<label>/ses-<label>/eeg/sub-<label>_ses-<label>_task-efr_acq-<label>_run-<index>_eeg.vhdr`, with the matching `.eeg`, `.vmrk`, `_eeg.json` and `_channels.tsv` files.
+
+| Entity | Meaning |
+|---|---|
+| `ses-pretDCS`, `ses-posttDCS` | EEG recorded before or after tDCS |
+| `task-efr` | Passive listening to the syllable |
+| `acq-left`, `acq-right` | Ear that received the stimulus |
+| `run-01` to `run-06` | Block number, as in the upstream file name |
+
+There are 110 BrainVision recordings converted from BDF, not the full 120. In the pre-tDCS session, `sub-03` has no right-ear block 4, and `sub-05` has only left-ear blocks 1 to 3. Those blocks are absent from the GIN record.
+
+## Recording setup
+- **System:** BioSemi ActiveTwo, 16384 Hz sampling rate. Ground electrodes were CMS and DRL at parieto-occipital sites.
+- **Channels:** 48 per recording: 32 inputs with cap position names, 8 external electrode inputs (`EXG1` to `EXG8`), 7 auxiliary inputs (types GSR, MISC, RESP, PPG and TEMP) and 1 `Status` trigger channel (type TRIG).
+- **Which channels carry signal:** the publication reports three active scalp electrodes (Cz, C3 and C4) with bilateral earlobes as reference. In 9 upstream files checked across the five participants, the 32 cap-named inputs, including the one named `Cz`, contained only about 1 microvolt of noise, and the auxiliary inputs were flat. The larger signals were on `EXG1` to `EXG6` (`EXG1` to `EXG5` in one file). The GIN record does not say which electrode was connected to which `EXG` input, so ask the authors before assigning positions.
+- The `status` column in `_channels.tsv` is a default value, not a quality rating.
+
+## Events
+There are no `_events.tsv` files, and the `.vmrk` files contain no markers. Stimulus timing is in the `Status` channel: in the files checked, its lower 16 bits switch briefly between 254 and 255 once every 240 ms, which matches the syllable plus the gap. The GIN record does not explain these codes or give the stimulus polarity of each sweep.
 
 ## Ethics
-The present study was approved by the UCL Research Ethics Committee, and informed consents were obtained from all participants who were recruited for the experiments. (Companion publication: `https://doi.org/10.1093/cercor/bhab298`.)
-
-
-## File Organization & Recording Setup
-- **Format:** 110 BrainVision recordings converted from BDF (`.vhdr`, `.vmrk`, `.eeg`), organized in BIDS format under `sub-<label>/eeg/`.
-- **Channel Count:** 48 channels per recording
-- **Sampling Rate:** 16384.0 Hz
-
-Upstream license file: https://gin.g-node.org/guangting-mai/tdcs-eeg_data_cercor-bhab298/raw/master/LICENSE
+The present study was approved by the UCL Research Ethics Committee, and informed consents were obtained from all participants who were recruited for the experiments. (Quoted from the companion publication, https://doi.org/10.1093/cercor/bhab298.)

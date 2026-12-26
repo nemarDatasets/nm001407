@@ -16,8 +16,14 @@
   "ReferencesAndLinks": [
     "https://doi.org/10.1093/cercor/bhab298"
   ],
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "EthicsApprovals": [
     "The present study was approved by the UCL Research Ethics Committee, and informed consents were obtained from all participants who were recruited for the experiments."
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "BDF to BrainVision conversion",
+      "Description": "BioSemi BDF recordings from the GIN record converted to BrainVision format and organized as BIDS."
+    }
   ]
 }

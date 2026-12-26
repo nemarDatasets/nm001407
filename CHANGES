@@ -1,3 +1,8 @@
+1.0.4	2026-12-26
+	- Rewrote README: source, participant group, stimulus, entity labels, missing blocks, channels that carry signal, and location of stimulus timing.
+	- Corrected the type of the 7 auxiliary inputs (GSR1, GSR2, Erg1, Erg2, Resp, Plet, Temp) from EEG to GSR, MISC, RESP, PPG or TEMP in all channels.tsv files, and updated the channel counts in all *_eeg.json files.
+	- Added the CC0-1.0 LICENSE text.
+
 1.0.3	2026-12-26
 	- Corrected Manufacturer from Brain Products to BioSemi in all 110 *_eeg.json sidecars to match the BioSemi BDF recordings.
 
