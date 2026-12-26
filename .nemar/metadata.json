@@ -3,7 +3,7 @@
   "pipeline_stage": "validated",
   "title": "Causal relationship between the right auditory cortex and speech-evoked envelope-following response: tDCS-EEG dataset",
   "description": "Scalp EEG recorded before and after transcranial direct current stimulation (tDCS) while participants passively listened to a repeated speech syllable, used to measure the speech-evoked envelope-following response (EFR). The dataset is a BIDS conversion of BioSemi recordings from five participants who received anodal tDCS over the right auditory cortex. It supports investigation of the causal role of the right auditory cortex in the EFR.",
-  "methods_description": "BioSemi ActiveTwo EEG recorded at 16384 Hz with 48 channels per recording. A 120 ms /i/ syllable (136 Hz fundamental frequency) was played monaural at 85 dB SPL, with 3000 sweeps per ear split into six blocks. EEG was recorded before and after 25 minutes of 1 mA tDCS while participants looked at a fixation cross.",
+  "methods_description": "BioSemi ActiveTwo EEG at 16384 Hz was recorded before and after 25 minutes of 1 mA tDCS. Participants passively listened to a 120 ms /i/ syllable (136 Hz fundamental frequency) presented monaurally at 85 dB SPL. Each ear received 3000 sweeps, split into six blocks of 500, while participants looked at a fixation cross.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -68,5 +68,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "3c29fa43ab0245f1cf8dc5f79a18883ebffce07041720af8e70ae8f82dcd219b"
+  "source_hash": "376a1ac3aa184463e94fe0046e079bbdedd76c82b0d9e995a9eed34565bdec82"
 }
