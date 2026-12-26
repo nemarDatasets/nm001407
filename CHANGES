@@ -1,2 +1,5 @@
+1.0.3	2026-12-26
+	- Corrected Manufacturer from Brain Products to BioSemi in all 110 *_eeg.json sidecars to match the BioSemi BDF recordings.
+
 1.0.2	2026-12-20
   - Added file organization and recording setup section to README, updated 110 BDF recordings to 110 BrainVision recordings converted from BDF, and removed non-standard LICENSE file.
