@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Causal relationship between the right auditory cortex and speech-evoked envelope-following response: tDCS-EEG dataset",
-  "description": "Scalp EEG recorded before and after transcranial direct current stimulation (tDCS) while participants passively listened to a repeated speech syllable, used to measure the speech-evoked envelope-following response (EFR). The dataset is a BIDS conversion of BioSemi recordings from five participants who received anodal tDCS over the right auditory cortex. It supports investigation of the causal role of the right auditory cortex in the EFR.",
-  "methods_description": "BioSemi ActiveTwo EEG at 16384 Hz was recorded before and after 25 minutes of 1 mA tDCS. Participants passively listened to a 120 ms /i/ syllable (136 Hz fundamental frequency) presented monaurally at 85 dB SPL. Each ear received 3000 sweeps, split into six blocks of 500, while participants looked at a fixation cross.",
+  "description": "Scalp EEG recorded before and after transcranial direct current stimulation (tDCS) while participants passively listened to a repeated speech syllable, used to measure the speech-evoked envelope-following response (EFR). The dataset tests the causal role of the right auditory cortex in the EFR. It is a BIDS conversion of BioSemi recordings from five participants who received anodal tDCS over the right auditory cortex, and it covers both pre- and post-stimulation sessions.",
+  "methods_description": "BioSemi ActiveTwo EEG was recorded at 16384 Hz during passive listening to a 120 ms /i/ syllable (136 Hz fundamental frequency, 85 dB SPL) presented to one ear. Each ear received 3000 sweeps in six blocks. tDCS was applied at 1 mA for 25 minutes, and the post-tDCS EEG was completed within 45 minutes of stimulation ending.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,6 +15,9 @@
       "term": "EEG"
     },
     {
+      "term": "tDCS"
+    },
+    {
       "term": "Transcranial Direct Current Stimulation",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D065908"
@@ -23,14 +26,10 @@
       "term": "envelope-following response"
     },
     {
-      "term": "Auditory Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001303"
+      "term": "auditory cortex"
     },
     {
-      "term": "Speech Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013067"
+      "term": "speech perception"
     }
   ],
   "related_identifiers": [
@@ -68,5 +67,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "376a1ac3aa184463e94fe0046e079bbdedd76c82b0d9e995a9eed34565bdec82"
+  "source_hash": "8d241049e1b78b78685b7385cc4fe252e49f9d5de4c98f08ee8ea537aa3e5ce5"
 }
